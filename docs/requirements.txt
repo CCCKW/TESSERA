@@ -1,0 +1,8 @@
+sphinx>=7
+furo
+myst-parser
+sphinx-copybutton
+numpy
+scipy
+pandas
+matplotlib
