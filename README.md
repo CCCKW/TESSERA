@@ -5,7 +5,7 @@ metacells from single-cell Hi-C data. It computes cell similarities from contact
 (50 kb, 500 kb and 1 Mb by default) and, optionally, from paired modalities, fits metacells jointly across these views
 by kernel archetypal analysis, and pools the contacts of each metacell into contact maps for structural analysis.
 
-Documentation: https://tessera.readthedocs.io
+Documentation: https://tessera-sc3dg.readthedocs.io
 
 ## Installation
 
@@ -41,7 +41,7 @@ hdata.obs["metacell"]                         # metacell of each cell
 tessera.tl.aggregate_metacell_mat(hdata)      # metacell contact matrices
 ```
 
-See the [tutorial](https://tessera.readthedocs.io/en/latest/tutorials/lee_snm3c.html) for a complete example.
+See the [tutorial](https://tessera-sc3dg.readthedocs.io/en/latest/tutorials/lee_snm3c.html) for a complete example.
 
 ## Repository layout
 

@@ -50,7 +50,7 @@ docs = [
 
 [project.urls]
 Homepage = "https://github.com/CCCKW/TESSERA"
-Documentation = "https://tessera.readthedocs.io"
+Documentation = "https://tessera-sc3dg.readthedocs.io"
 Issues = "https://github.com/CCCKW/TESSERA/issues"
 
 [tool.setuptools.packages.find]
